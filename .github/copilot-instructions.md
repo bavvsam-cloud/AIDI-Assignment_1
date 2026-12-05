@@ -1,0 +1,1 @@
+Read AGENTS.md in the repository root first, then follow its instructions.
