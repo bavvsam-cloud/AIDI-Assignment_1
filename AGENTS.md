@@ -16,6 +16,7 @@ Goal: given a Queens address and a sale date, predict whether the sale lands abo
 - Before writing any number into A3.md, follow skills/check-numbers/SKILL.md.
 - A3.md is the living record of my decisions; update it when a decision changes.
 - Jot notes only, up to 4 per decision.
+- Run A3_data_checks.ipynb in VS Code. The data files live in data/ (not in the repo, see README.md).
 
 ## Working style
 - Plans: short, a few bullets.
