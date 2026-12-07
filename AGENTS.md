@@ -21,4 +21,4 @@ Goal: given a Queens address and a sale date, predict whether the sale lands abo
 - Plans: short, a few bullets.
 - Act on clear steps; ask me on real decisions (see "When to act, investigate or ask").
 - Explain very simply, like I'm a beginner; define any new term in one sentence.
-- Windows, VS Code, GitHub Desktop, Google Colab.   
+- Windows, VS Code (notebooks run locally), GitHub Desktop.   
